@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Diario - Línea de Tiempo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">📅 Mi Diario</div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#" class="nav-link active" data-section="home">Inicio</a></li>
+                <li><a href="#" class="nav-link" data-section="insert">Insertar</a></li>
+                <li><a href="#" class="nav-link" data-section="account">Cuenta</a></li>
+                <li><a href="#" class="nav-link" data-section="calendar">Calendario</a></li>
+                <li><a href="#" class="nav-link" data-section="records">Registros</a></li>
+                <li><a href="#" class="nav-link" data-section="stats">Estadísticas</a></li>
+                <li><a href="#" class="nav-link" data-section="todo">TODO</a></li>
+                <li><a href="#" class="nav-link" data-section="timeline">Timeline</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+        <!-- Sección de inicio -->
+        <section id="home" class="section active">
+            <div class="welcome-section">
+                <div class="user-avatar" id="userAvatar">👤</div>
+                <h1 class="welcome-title">¡Bienvenido de vuelta!</h1>
+                <p class="welcome-subtitle">Registra y revive tus momentos más importantes</p>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">
+                        <div class="date-display">09</div>
+                        <div class="month-display">Agosto</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="day-indicator">S</div>
+                        <h3 class="activity-title">Día productivo de desarrollo</h3>
+                        <p class="activity-description">
+                            Completé la aplicación de registro diario con línea de tiempo. 
+                            Implementé todas las funcionalidades requeridas incluyendo tema oscuro, 
+                            botones flotantes y navegación responsive.
+                        </p>
+                        <a href="#" class="view-full-day">Ver día completo</a>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">
+                        <div class="date-display">08</div>
+                        <div class="month-display">Agosto</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="day-indicator">V</div>
+                        <h3 class="activity-title">Planificación y diseño</h3>
+                        <p class="activity-description">
+                            Dediqué tiempo a planificar la estructura de la aplicación y 
+                            crear los mockups iniciales. Definí la paleta de colores y 
+                            el sistema de navegación.
+                        </p>
+                        <a href="#" class="view-full-day">Ver día completo</a>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">
+                        <div class="date-display">07</div>
+                        <div class="month-display">Agosto</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="day-indicator">J</div>
+                        <h3 class="activity-title">Reunión de requerimientos</h3>
+                        <p class="activity-description">
+                            Analicé en detalle todos los requerimientos del proyecto. 
+                            Identifiqué las funcionalidades principales y comencé a 
+                            bosquejar la arquitectura de la aplicación.
+                        </p>
+                        <a href="#" class="view-full-day">Ver día completo</a>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de inserción -->
+        <section id="insert" class="section">
+            <div class="form-container fade-in">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-color);">
+                    📝 Registrar Nueva Actividad
+                </h2>
+                <form id="activityForm">
+                    <div class="form-group">
+                        <label for="activityDate">Fecha</label>
+                        <input type="date" id="activityDate" name="date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="activityTitle">Título de la actividad</label>
+                        <input type="text" id="activityTitle" name="title" placeholder="¿Qué hiciste hoy?" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="activityDescription">Descripción detallada</label>
+                        <textarea id="activityDescription" name="description" placeholder="Describe tu día en detalle..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="activityMood">Estado de ánimo</label>
+                        <select id="activityMood" name="mood">
+                            <option value="">Selecciona tu estado de ánimo</option>
+                            <option value="excelente">😄 Excelente</option>
+                            <option value="bueno">😊 Bueno</option>
+                            <option value="neutral">😐 Neutral</option>
+                            <option value="regular">😕 Regular</option>
+                            <option value="malo">😢 Malo</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">💾 Guardar Actividad</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Otras secciones (placeholder) -->
+        <section id="account" class="section">
+            <div class="form-container fade-in">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-color);">
+                    👤 Mi Cuenta
+                </h2>
+                <p style="text-align: center; color: var(--text-light);">
+                    Funcionalidad de cuenta en desarrollo...
+                </p>
+            </div>
+        </section>
+
+        <section id="calendar" class="section">
+            <div class="form-container fade-in">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-color);">
+                    📅 Calendario
+                </h2>
+                <p style="text-align: center; color: var(--text-light);">
+                    Vista de calendario en desarrollo...
+                </p>
+            </div>
+        </section>
+
+        <section id="records" class="section">
+            <div class="form-container fade-in">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-color);">
+                    📊 Registros
+                </h2>
+                <p style="text-align: center; color: var(--text-light);">
+                    Gestión de registros en desarrollo...
+                </p>
+            </div>
+        </section>
+
+        <section id="stats" class="section">
+            <div class="form-container fade-in">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-color);">
+                    📈 Estadísticas
+                </h2>
+                <p style="text-align: center; color: var(--text-light);">
+                    Análisis estadístico en desarrollo...
+                </p>
+            </div>
+        </section>
+
+        <section id="todo" class="section">
+            <div class="form-container fade-in">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-color);">
+                    ✅ Lista de Tareas
+                </h2>
+                <p style="text-align: center; color: var(--text-light);">
+                    Gestor de tareas en desarrollo...
+                </p>
+            </div>
+        </section>
+
+        <section id="timeline" class="section">
+            <div class="form-container fade-in">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-color);">
+                    🕒 Vista Exclusiva Timeline
+                </h2>
+                <p style="text-align: center; color: var(--text-light);">
+                    Vista especializada de timeline en desarrollo...
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Botones flotantes -->
+    <div class="floating-buttons">
+        <div class="fab-options" id="fabOptions">
+            <button class="fab-option fab-edit" title="Insertar nueva actividad" id="fabEdit">✏️</button>
+            <button class="fab-option fab-theme" title="Cambiar tema" id="fabTheme">🌙</button>
+            <button class="fab-option fab-user" title="Mi cuenta" id="fabUser">👤</button>
+            <button class="fab-option fab-close" title="Cerrar menú" id="fabClose">✖️</button>
+        </div>
+        <button class="main-fab" id="mainFab">⚙️</button>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
